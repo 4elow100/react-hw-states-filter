@@ -1,0 +1,61 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.filters-btn-field {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 30px;
+}
+
+.filter-btn {
+  padding: 5px 10px;
+
+  color: #525252;
+  background-color: white;
+  border: 1px solid #525252;
+  outline: none;
+}
+
+.filter-btn:hover {
+  cursor: pointer;
+}
+
+.filter-btn.selected{
+  color: white;
+  background-color: #525252;
+}
+
+.projects-list {
+  column-count: 3;
+  column-gap: 20px;
+  column-fill: balance;
+
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.projects-list.lower-three-childs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 1180px;
+}
+
+.project {
+  display: block;
+  width: 380px;
+  margin-bottom: 20px;
+}
+
+.project img {
+  display: block;
+  width: 100%;
+}
+
+
+
+
